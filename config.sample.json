@@ -1,0 +1,15 @@
+{
+  "discord_token": "",
+  "channel_id": ,
+   "check_interval_minutes": 15,
+  "twitter_api": {
+    "bearer_token": ""
+  },
+  "handles": [
+    "coinbaseassets",
+    "binance",
+    "BinanceWallet",
+    "Official_Upbit",
+    "BithumbOfficial"
+  ]
+}
